@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthGuard AI - Upload Reports</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/upload.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-heartbeat"></i> HealthGuard AI</h1>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+                <li><a href="chatbot.html"><i class="fas fa-robot"></i> <span>AI Assistant</span></a></li>
+                <li class="active"><a href="upload.html"><i class="fas fa-file-medical"></i> <span>Upload Reports</span></a></li>
+                <li><a href="consultation.html"><i class="fas fa-user-md"></i> <span>Consult Doctor</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> <span>Profile</span></a></li>
+                <li class="logout"><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Upload Medical Reports</h2>
+                <div class="user-info">
+                    <span id="user-name">Welcome, User</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="upload-container">
+                <div class="upload-section">
+                    <h3>Upload Your Medical Reports</h3>
+                    <p class="section-description">Upload your medical reports for AI analysis. Our system will analyze your reports and provide insights.</p>
+                    
+                    <div class="upload-area" id="upload-area">
+                        <div class="upload-icon">
+                            <i class="fas fa-file-medical"></i>
+                        </div>
+                        <p>Drag and drop your files here</p>
+                        <p class="upload-or">OR</p>
+                        <label for="file-upload" class="btn-primary">Browse Files</label>
+                        <input type="file" id="file-upload" accept="image/*,.pdf" multiple hidden>
+                        <p class="upload-hint">Supported formats: JPG, PNG, PDF (Max size: 10MB)</p>
+                    </div>
+                    
+                    <div class="upload-preview" id="upload-preview">
+                        <h4>Selected Files</h4>
+                        <div class="file-list" id="file-list">
+                            <!-- Files will be listed here dynamically -->
+                        </div>
+                        <button id="upload-btn" class="btn-primary" disabled>Upload Files</button>
+                    </div>
+                </div>
+                
+                <div class="report-history">
+                    <h3>Previous Reports</h3>
+                    <div class="report-list">
+                        <div class="report-item">
+                            <div class="report-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="report-details">
+                                <h4>Blood Test Report</h4>
+                                <p>Uploaded on: May 15, 2023</p>
+                                <div class="report-status analyzed">
+                                    <i class="fas fa-check-circle"></i> Analyzed
+                                </div>
+                            </div>
+                            <div class="report-actions">
+                                <button class="btn-icon" title="View Report">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="btn-icon" title="View Analysis">
+                                    <i class="fas fa-chart-bar"></i>
+                                </button>
+                                <button class="btn-icon" title="Download">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="report-item">
+                            <div class="report-icon">
+                                <i class="fas fa-file-image"></i>
+                            </div>
+                            <div class="report-details">
+                                <h4>X-Ray Scan</h4>
+                                <p>Uploaded on: April 28, 2023</p>
+                                <div class="report-status analyzed">
+                                    <i class="fas fa-check-circle"></i> Analyzed
+                                </div>
+                            </div>
+                            <div class="report-actions">
+                                <button class="btn-icon" title="View Report">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                                <button class="btn-icon" title="View Analysis">
+                                    <i class="fas fa-chart-bar"></i>
+                                </button>
+                                <button class="btn-icon" title="Download">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="upload-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Privacy Protected</h4>
+                            <p>Your medical reports are encrypted and securely stored. We prioritize your privacy and data security.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>AI Analysis</h4>
+                            <p>Our advanced AI analyzes your reports to provide insights and recommendations based on medical standards.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Expert Review</h4>
+                            <p>Connect with healthcare professionals for expert review of your reports and personalized advice.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/upload.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

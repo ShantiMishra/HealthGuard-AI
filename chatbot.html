@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthGuard AI - AI Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-heartbeat"></i> HealthGuard AI</h1>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+                <li class="active"><a href="chatbot.html"><i class="fas fa-robot"></i> <span>AI Assistant</span></a></li>
+                <li><a href="upload.html"><i class="fas fa-file-medical"></i> <span>Upload Reports</span></a></li>
+                <li><a href="consultation.html"><i class="fas fa-user-md"></i> <span>Consult Doctor</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> <span>Profile</span></a></li>
+                <li class="logout"><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>AI Health Assistant</h2>
+                <div class="user-info">
+                    <span id="user-name">Welcome, User</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="chatbot-container">
+                <div class="chat-header">
+                    <div class="chat-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chat-info">
+                        <h3>HealthGuard AI</h3>
+                        <p>Your AI Health Assistant</p>
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! I'm your AI health assistant. How can I help you today?</p>
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chat-input-container">
+                    <div class="voice-controls">
+                        <button id="voice-input-btn" class="voice-btn" title="Voice Input">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <button id="voice-output-btn" class="voice-btn" title="Text-to-Speech">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                    </div>
+                    <div class="chat-input-wrapper">
+                        <input type="text" id="chat-input" placeholder="Type your health question here..." autocomplete="off">
+                        <button id="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="voice-feedback" id="voice-feedback">
+                    <div class="voice-wave">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                    <p>Listening...</p>
+                    <button id="stop-voice-btn">
+                        <i class="fas fa-stop"></i>
+                    </button>
+                </div>
+                
+                <div class="chat-suggestions">
+                    <p>Try asking:</p>
+                    <div class="suggestion-chips">
+                        <button class="suggestion-chip">What are symptoms of diabetes?</button>
+                        <button class="suggestion-chip">How can I improve my sleep?</button>
+                        <button class="suggestion-chip">Recommend exercises for back pain</button>
+                        <button class="suggestion-chip">What foods boost immunity?</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/chatbot.js"></script>
+    <script src="js/voice-assistant.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

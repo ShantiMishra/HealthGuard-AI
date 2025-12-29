@@ -1,0 +1,307 @@
+/* Consultation Page Specific Styles */
+
+.consultation-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.ai-recommendation, .specialist-section, .upcoming-consultations, .consultation-history {
+    background-color: var(--bg-light);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    box-shadow: var(--shadow);
+}
+
+.ai-recommendation h3, .specialist-section h3, .upcoming-consultations h3, .consultation-history h3 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+    font-size: 18px;
+}
+
+/* AI Recommendation */
+.recommendation-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--bg-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+}
+
+.recommendation-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(74, 107, 255, 0.1);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.recommendation-content {
+    flex: 1;
+}
+
+.recommendation-content p {
+    margin-bottom: 15px;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Specialist Filter */
+.specialist-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+    background-color: var(--bg-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-group label {
+    margin-bottom: 8px;
+    display: block;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--bg-light);
+    color: var(--text-color);
+}
+
+#search-btn {
+    align-self: flex-end;
+    margin-top: 24px;
+}
+
+/* Specialists List */
+.specialists-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.specialist-card {
+    background-color: var(--bg-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: var(--transition);
+}
+
+.specialist-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.specialist-image {
+    position: relative;
+    height: 150px;
+    overflow: hidden;
+}
+
+.specialist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.specialist-availability {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: var(--warning-color);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.specialist-availability.available {
+    background-color: var(--success-color);
+}
+
+.specialist-info {
+    padding: 20px;
+}
+
+.specialist-info h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.specialist-title {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.specialist-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    color: var(--warning-color);
+}
+
+.specialist-rating span {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.specialist-experience {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.specialist-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Consultation Items */
+.consultation-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.consultation-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--bg-color);
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.consultation-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.consultation-time {
+    width: 80px;
+    text-align: center;
+    margin-right: 20px;
+}
+
+.consultation-time .date {
+    font-weight: 600;
+    color: var(--text-color);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.consultation-time .time {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.consultation-details {
+    flex: 1;
+}
+
+.consultation-details h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.consultation-details p {
+    color: var(--primary-color);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.consultation-type {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.consultation-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.consultation-item.past {
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .specialists-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .recommendation-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .specialist-filter {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    #search-btn {
+        align-self: stretch;
+        margin-top: 10px;
+    }
+    
+    .consultation-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .consultation-time {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .consultation-actions {
+        align-self: flex-end;
+    }
+}
+
+@media (max-width: 576px) {
+    .specialist-actions, .consultation-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .specialist-actions button, .consultation-actions button {
+        width: 100%;
+    }
+}

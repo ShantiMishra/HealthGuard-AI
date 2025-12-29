@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthGuard AI - Consult Doctor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/consultation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-heartbeat"></i> HealthGuard AI</h1>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+                <li><a href="chatbot.html"><i class="fas fa-robot"></i> <span>AI Assistant</span></a></li>
+                <li><a href="upload.html"><i class="fas fa-file-medical"></i> <span>Upload Reports</span></a></li>
+                <li class="active"><a href="consultation.html"><i class="fas fa-user-md"></i> <span>Consult Doctor</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> <span>Profile</span></a></li>
+                <li class="logout"><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Consult with Healthcare Professionals</h2>
+                <div class="user-info">
+                    <span id="user-name">Welcome, User</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="consultation-container">
+                <div class="ai-recommendation">
+                    <h3>AI Recommendation</h3>
+                    <div class="recommendation-box">
+                        <div class="recommendation-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="recommendation-content">
+                            <p>Based on your recent health data and uploaded reports, our AI suggests consulting with a <strong>Cardiologist</strong> for a professional opinion on your heart health indicators.</p>
+                            <button class="btn-primary">Find Cardiologist</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specialist-section">
+                    <h3>Find Specialists</h3>
+                    <div class="specialist-filter">
+                        <div class="filter-group">
+                            <label for="specialty">Specialty</label>
+                            <select id="specialty">
+                                <option value="all">All Specialties</option>
+                                <option value="cardiologist">Cardiologist</option>
+                                <option value="dermatologist">Dermatologist</option>
+                                <option value="neurologist">Neurologist</option>
+                                <option value="orthopedic">Orthopedic</option>
+                                <option value="pediatrician">Pediatrician</option>
+                                <option value="psychiatrist">Psychiatrist</option>
+                                <option value="gynecologist">Gynecologist</option>
+                                <option value="ophthalmologist">Ophthalmologist</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="availability">Availability</label>
+                            <select id="availability">
+                                <option value="all">Any Time</option>
+                                <option value="today">Today</option>
+                                <option value="tomorrow">Tomorrow</option>
+                                <option value="this-week">This Week</option>
+                                <option value="next-week">Next Week</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="rating">Rating</label>
+                            <select id="rating">
+                                <option value="all">Any Rating</option>
+                                <option value="4+">4+ Stars</option>
+                                <option value="3+">3+ Stars</option>
+                            </select>
+                        </div>
+                        <button id="search-btn" class="btn-primary">Search</button>
+                    </div>
+                    
+                    <div class="specialists-list">
+                        <div class="specialist-card">
+                            <div class="specialist-image">
+                                <img src="https://via.placeholder.com/150" alt="Dr. Sarah Johnson">
+                                <div class="specialist-availability available">Available Today</div>
+                            </div>
+                            <div class="specialist-info">
+                                <h4>Dr. Sarah Johnson</h4>
+                                <p class="specialist-title">Cardiologist</p>
+                                <div class="specialist-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5 (120 reviews)</span>
+                                </div>
+                                <p class="specialist-experience"><i class="fas fa-briefcase"></i> 12 years experience</p>
+                                <div class="specialist-actions">
+                                    <button class="btn-outline">View Profile</button>
+                                    <button class="btn-primary">Book Consultation</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="specialist-card">
+                            <div class="specialist-image">
+                                <img src="https://via.placeholder.com/150" alt="Dr. Michael Chen">
+                                <div class="specialist-availability available">Available Today</div>
+                            </div>
+                            <div class="specialist-info">
+                                <h4>Dr. Michael Chen</h4>
+                                <p class="specialist-title">Cardiologist</p>
+                                <div class="specialist-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>4.0 (98 reviews)</span>
+                                </div>
+                                <p class="specialist-experience"><i class="fas fa-briefcase"></i> 8 years experience</p>
+                                <div class="specialist-actions">
+                                    <button class="btn-outline">View Profile</button>
+                                    <button class="btn-primary">Book Consultation</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="specialist-card">
+                            <div class="specialist-image">
+                                <img src="https://via.placeholder.com/150" alt="Dr. Emily Rodriguez">
+                                <div class="specialist-availability">Available Tomorrow</div>
+                            </div>
+                            <div class="specialist-info">
+                                <h4>Dr. Emily Rodriguez</h4>
+                                <p class="specialist-title">Cardiologist</p>
+                                <div class="specialist-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0 (156 reviews)</span>
+                                </div>
+                                <p class="specialist-experience"><i class="fas fa-briefcase"></i> 15 years experience</p>
+                                <div class="specialist-actions">
+                                    <button class="btn-outline">View Profile</button>
+                                    <button class="btn-primary">Book Consultation</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="upcoming-consultations">
+                    <h3>Your Upcoming Consultations</h3>
+                    <div class="consultation-list">
+                        <div class="consultation-item">
+                            <div class="consultation-time">
+                                <div class="date">May 25</div>
+                                <div class="time">10:30 AM</div>
+                            </div>
+                            <div class="consultation-details">
+                                <h4>Dr. Sarah Johnson</h4>
+                                <p>Cardiologist</p>
+                                <div class="consultation-type">
+                                    <i class="fas fa-video"></i> Video Consultation
+                                </div>
+                            </div>
+                            <div class="consultation-actions">
+                                <button class="btn-outline">Reschedule</button>
+                                <button class="btn-primary">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="consultation-history">
+                    <h3>Past Consultations</h3>
+                    <div class="consultation-list">
+                        <div class="consultation-item past">
+                            <div class="consultation-time">
+                                <div class="date">May 10</div>
+                                <div class="time">2:00 PM</div>
+                            </div>
+                            <div class="consultation-details">
+                                <h4>Dr. Robert Williams</h4>
+                                <p>General Physician</p>
+                                <div class="consultation-type">
+                                    <i class="fas fa-video"></i> Video Consultation
+                                </div>
+                            </div>
+                            <div class="consultation-actions">
+                                <button class="btn-outline">View Summary</button>
+                                <button class="btn-primary">Book Again</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/consultation.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

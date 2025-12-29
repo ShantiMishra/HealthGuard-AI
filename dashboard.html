@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthGuard AI - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-heartbeat"></i> HealthGuard AI</h1>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active"><a href="dashboard.html"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+                <li><a href="chatbot.html"><i class="fas fa-robot"></i> <span>AI Assistant</span></a></li>
+                <li><a href="upload.html"><i class="fas fa-file-medical"></i> <span>Upload Reports</span></a></li>
+                <li><a href="consultation.html"><i class="fas fa-user-md"></i> <span>Consult Doctor</span></a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> <span>Profile</span></a></li>
+                <li class="logout"><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Dashboard</h2>
+                <div class="user-info">
+                    <span id="user-name">Welcome, User</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <div class="health-summary">
+                    <h3>Your Health Summary</h3>
+                    <div class="health-cards">
+                        <div class="health-card" data-type="heart">
+                            <div class="card-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Heart Rate</h4>
+                                <p class="card-value">72 BPM</p>
+                                <p class="card-status normal">Normal</p>
+                            </div>
+                        </div>
+                        <div class="health-card" data-type="bmi">
+                            <div class="card-icon">
+                                <i class="fas fa-weight"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>BMI</h4>
+                                <p class="card-value">23.5</p>
+                                <p class="card-status normal">Normal</p>
+                            </div>
+                        </div>
+                        <div class="health-card" data-type="activity">
+                            <div class="card-icon">
+                                <i class="fas fa-walking"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Activity</h4>
+                                <p class="card-value">5,230 steps</p>
+                                <p class="card-status warning">Below Target</p>
+                            </div>
+                        </div>
+                        <div class="health-card" data-type="sleep">
+                            <div class="card-icon">
+                                <i class="fas fa-bed"></i>
+                            </div>
+                            <div class="card-content">
+                                <h4>Sleep</h4>
+                                <p class="card-value">7.2 hours</p>
+                                <p class="card-status normal">Good</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-recommendations">
+                    <h3>AI Health Recommendations</h3>
+                    <div class="recommendation-card">
+                        <div class="recommendation-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <div class="recommendation-content">
+                            <h4>Increase Daily Activity</h4>
+                            <p>You're currently below your daily step target. Try to incorporate more walking into your routine - perhaps a 15-minute walk after lunch or dinner would help reach your goal.</p>
+                        </div>
+                    </div>
+                    <div class="recommendation-card">
+                        <div class="recommendation-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <div class="recommendation-content">
+                            <h4>Nutrition Suggestion</h4>
+                            <p>Based on your recent health data, consider increasing your intake of vitamin-rich foods like leafy greens and fruits to boost your immune system.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="health-trends">
+                    <h3>Your Health Trends</h3>
+                    <div class="trend-chart">
+                        <canvas id="healthTrendChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <h3>Quick Actions</h3>
+                    <div class="action-buttons">
+                        <a href="chatbot.html" class="action-button chat-action">
+                            <i class="fas fa-robot"></i>
+                            <span>Ask AI Assistant</span>
+                            <p>Get instant health advice and answers to your questions</p>
+                        </a>
+                        <a href="upload.html" class="action-button upload-action">
+                            <i class="fas fa-file-upload"></i>
+                            <span>Upload Health Report</span>
+                            <p>Upload medical reports for AI analysis and insights</p>
+                        </a>
+                        <a href="consultation.html" class="action-button consult-action">
+                            <i class="fas fa-user-md"></i>
+                            <span>Schedule Consultation</span>
+                            <p>Schedule a consultation with healthcare professionals</p>
+                        </a>
+                        <a href="profile.html" class="action-button profile-action">
+                            <i class="fas fa-user-cog"></i>
+                            <span>Profile Settings</span>
+                            <p>Update your profile and preferences</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
